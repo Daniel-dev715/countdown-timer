@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 New Year Countdown</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main container for the countdown timer -->
+    <div class="container">
+        <!-- Header section with the main title -->
+        <div class="header">
+            <h1>Welcome to <span class="highlight">2026</span></h1>
+            <p class="subtitle">The countdown has begun...</p>
+        </div>
+
+        <!-- Main countdown display -->
+        <div class="countdown-wrapper">
+            <!-- Days counter -->
+            <div class="countdown-item">
+                <div class="countdown-number" id="days">0</div>
+                <div class="countdown-label">Days</div>
+            </div>
+
+            <!-- Hours counter -->
+            <div class="countdown-item">
+                <div class="countdown-number" id="hours">0</div>
+                <div class="countdown-label">Hours</div>
+            </div>
+
+            <!-- Minutes counter -->
+            <div class="countdown-item">
+                <div class="countdown-number" id="minutes">0</div>
+                <div class="countdown-label">Minutes</div>
+            </div>
+
+            <!-- Seconds counter -->
+            <div class="countdown-item">
+                <div class="countdown-number" id="seconds">0</div>
+                <div class="countdown-label">Seconds</div>
+            </div>
+        </div>
+
+        <!-- Motivational message that appears when year changes -->
+        <div class="message" id="message">
+            <h2>Get Ready for an Amazing Year Ahead! 🎉</h2>
+        </div>
+
+        <!-- Share buttons section for sending to friends and family -->
+        <div class="share-section">
+            <p>Share with your loved ones:</p>
+            <div class="share-buttons">
+                <button class="share-btn whatsapp" onclick="shareWhatsApp()">
+                    <span>📱 WhatsApp</span>
+                </button>
+                <button class="share-btn facebook" onclick="shareFacebook()">
+                    <span>👍 Facebook</span>
+                </button>
+                <button class="share-btn twitter" onclick="shareTwitter()">
+                    <span>🐦 Twitter</span>
+                </button>
+                <button class="share-btn copy" onclick="copyLink()">
+                    <span>🔗 Copy Link</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti elements (animated falling particles) -->
+    <div id="confetti-container"></div>
+
+    <!-- Link to JavaScript file -->
+    <script src="index.js"></script>
+</body>
+</html>
